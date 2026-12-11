@@ -4,15 +4,6 @@
 
 [![LINUX DO](https://img.shields.io/badge/Community-LINUX%20DO-0064e0?style=flat-square)](https://linux.do/)
 
-## Join the Community
-
-<p>
-  <img src="public/community-qr.jpg" alt="QQ Group QR Code" width="220" />
-  <img src="public/community-wechat-qr.jpg" alt="WeChat Group QR Code" width="220" />
-</p>
-
-> Bug reports, feature requests, and multi-account workflows | QQ Group: **`1134249277`** | WeChat QR above | [Telegram Group](https://t.me/+MvesIGdQFGxiODk9)
-
 A cross-platform (macOS / Windows / Android / iOS) multi-account isolation, quick-switching, and multi-agent collaboration workbench built with Tauri 2. Installed app name: **叠号** (English UI supported).
 
 ## Supported Services & Key Features
