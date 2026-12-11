@@ -389,12 +389,11 @@ cd relay-worker && npx wrangler deploy
 
 ## Token 赞助
 
-如果「叠号」帮你省下了时间，欢迎赞助一点 AI Token 续命 ☕（开源免费、纯属自愿，感谢每一份支持！）
+如果「未晚AI会议室」对你有帮助，欢迎自愿赞助，支持本项目的维护与开发。感谢你的支持！
 
 <p>
-  <img src="public/sponsor-wechat.jpg" alt="微信支付二维码" width="200" />
-  <img src="public/sponsor-alipay.jpg" alt="支付宝二维码" width="200" />
-  <img src="public/sponsor-binance.png" alt="币安支付二维码" width="200" />
+  <img src="public/weiwan-sponsor-wechat.png" alt="未晚AI会议室微信收款码" width="200" />
+  <img src="public/weiwan-sponsor-alipay.png" alt="未晚AI会议室支付宝收款码" width="200" />
 </p>
 
 ---
