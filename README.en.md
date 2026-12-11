@@ -168,15 +168,17 @@ For Muse/Meta or services where embedded OAuth is blocked, click **+ Add → Imp
 
 ## Download & Installation
 
-Download installers from [GitHub Releases](https://github.com/ldjx7/multi-agent-account-manager/releases):
+Download installers from this repository's [GitHub Releases](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/latest), or use the direct links below.
+
+The v0.7.0 release mirrors the original binaries. The installed app is still named Diehao and uses its original update source.
 
 | Platform | File | Requirements |
 | --- | --- | --- |
-| macOS | `account-manager-macos-universal.dmg` | Apple Silicon & Intel (macOS 14.0+) |
-| Windows | `account-manager-windows-x64-setup.exe` | x64 (Windows 10 / 11) |
-| Android | `account-manager-android-universal-release.apk` | Universal ABI (Android 7.0+) |
-| iOS | `account-manager-ios-unsigned.ipa` | Unsigned arm64 IPA (iOS 17.0+, self-sign) |
-| Chrome / Edge Companion Extension | `account-manager-browser-extension.zip` | Load unpacked in Developer mode |
+| macOS | [account-manager-macos-universal.dmg](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-macos-universal.dmg) | Apple Silicon & Intel (macOS 14.0+) |
+| Windows | [account-manager-windows-x64-setup.exe](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-windows-x64-setup.exe) | x64 (Windows 10 / 11) |
+| Android | [account-manager-android-universal-release.apk](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-android-universal-release.apk) | Universal ABI (Android 7.0+) |
+| iOS | [account-manager-ios-unsigned.ipa](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-ios-unsigned.ipa) | Unsigned arm64 IPA (iOS 17.0+, self-sign) |
+| Chrome / Edge Companion Extension | [account-manager-browser-extension.zip](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-browser-extension.zip) | Load unpacked in Developer mode |
 
 > `account-manager-macos-universal.app.tar.gz` is for macOS in-app auto-updates only. For first-time install, use the `.dmg`.
 
