@@ -203,12 +203,11 @@ cd relay-worker && npx wrangler deploy
 
 ## Token Sponsor
 
-If Diehao saves you time, feel free to sponsor a few AI tokens ☕ (free & open source, completely optional!).
+If Weiwan AI Meeting Room helps you, you can support this project's maintenance and development with a voluntary donation. Thank you for your support!
 
 <p>
-  <img src="public/sponsor-wechat.jpg" alt="WeChat Pay QR Code" width="200" />
-  <img src="public/sponsor-alipay.jpg" alt="Alipay QR Code" width="200" />
-  <img src="public/sponsor-binance.png" alt="Binance Pay QR Code" width="200" />
+  <img src="public/weiwan-sponsor-wechat.png" alt="Weiwan AI Meeting Room WeChat Pay QR Code" width="200" />
+  <img src="public/weiwan-sponsor-alipay.png" alt="Weiwan AI Meeting Room Alipay QR Code" width="200" />
 </p>
 
 ---
