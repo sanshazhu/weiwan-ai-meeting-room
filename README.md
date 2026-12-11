@@ -294,15 +294,17 @@
 
 ## 下载与安装
 
-前往 [GitHub Releases](https://github.com/ldjx7/multi-agent-account-manager/releases) 下载对应平台安装包：
+前往 [GitHub Releases](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/latest) 下载对应平台安装包，或直接点击下表下载。
+
+当前 v0.7.0 为原版安装包镜像，安装后名称仍为「叠号」，内置更新源仍沿用原版。
 
 | 平台 | 下载文件 | 架构 / 系统要求 |
 | --- | --- | --- |
-| macOS | `account-manager-macos-universal.dmg` | Apple Silicon & Intel（macOS 14.0+） |
-| Windows | `account-manager-windows-x64-setup.exe` | x64（Windows 10 / 11） |
-| Android | `account-manager-android-universal-release.apk` | 通用 ABI（Android 7.0+） |
-| iOS | `account-manager-ios-unsigned.ipa` | arm64 未签名安装包（iOS 17.0+，需自签） |
-| Chrome 浏览器伴侣扩展 | `account-manager-browser-extension.zip` | Chrome / Edge 解压安装（开发者模式） |
+| macOS | [account-manager-macos-universal.dmg](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-macos-universal.dmg) | Apple Silicon & Intel（macOS 14.0+） |
+| Windows | [account-manager-windows-x64-setup.exe](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-windows-x64-setup.exe) | x64（Windows 10 / 11） |
+| Android | [account-manager-android-universal-release.apk](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-android-universal-release.apk) | 通用 ABI（Android 7.0+） |
+| iOS | [account-manager-ios-unsigned.ipa](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-ios-unsigned.ipa) | arm64 未签名安装包（iOS 17.0+，需自签） |
+| Chrome 浏览器伴侣扩展 | [account-manager-browser-extension.zip](https://github.com/sanshazhu/weiwan-ai-meeting-room/releases/download/v0.7.0/account-manager-browser-extension.zip) | Chrome / Edge 解压安装（开发者模式） |
 
 > `account-manager-macos-universal.app.tar.gz` 仅用于 macOS 应用内自动更新，首次安装请下载 `.dmg`。
 
